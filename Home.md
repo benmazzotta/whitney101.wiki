@@ -1,7 +1,5 @@
 # Welcome 
 
-Welcome to the whitney101 wiki!
-
 Each Impact Audit has a wiki for discussion of the audit. 
 
 # Standard
