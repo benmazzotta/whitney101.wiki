@@ -2,7 +2,7 @@
 
 Each Impact Audit has a wiki for discussion of the audit. 
 
-# Standard
+# Overview
 
 The standard wiki pages are designed to facilitate discussion about the nonprofit. These are not the final draft, just a place to gather sources and take notes. 
 
