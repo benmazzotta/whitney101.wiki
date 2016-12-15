@@ -8,7 +8,7 @@ Each Impact Audit has a wiki for discussion of the audit.
 
 The standard wiki pages are designed to facilitate discussion about the nonprofit. These are not the final draft, just a place to gather sources and take notes. 
 
-* [Nonprofit description](wiki/Nonprofit_description)
+* [Nonprofit description](wiki/Nonprofit description)
 * Theory of change
 * Evidence review
 * Impact
